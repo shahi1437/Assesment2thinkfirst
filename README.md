@@ -88,7 +88,9 @@ npm run build
 The shared `food_rescue_db` database contains:
 
 - `restaurants`: `id`, `restaurant_name`, `address`, optional `contact`,
-  `created_at`, and `updated_at`.
+  an internal unique `identity_hash`, `created_at`, and `updated_at`. The
+  SHA-256 identity hash deduplicates normalized restaurant name/address pairs
+  while remaining compatible with the local MariaDB index-size limit.
 - `food_posts`: `id`, `restaurant_id`, `food_name`, optional `description`,
   positive `quantity`, `quantity_unit`, `pickup_deadline`,
   `freshness_deadline`, optional `pickup_instructions`, `status`,

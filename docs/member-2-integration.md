@@ -14,6 +14,7 @@ Use the same XAMPP database configured for this application:
 | `restaurant_name` | Required restaurant name |
 | `address` | Required pickup address |
 | `contact` | Optional online contact information |
+| `identity_hash` | Internal binary SHA-256 key for restaurant deduplication; do not modify |
 | `created_at`, `updated_at` | Database-managed timestamps |
 
 ### `food_posts`
